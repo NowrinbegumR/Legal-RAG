@@ -1,0 +1,6 @@
+numpy
+ollama
+sentence-transformers
+langchain
+qdrant-client
+PyMuPDF
